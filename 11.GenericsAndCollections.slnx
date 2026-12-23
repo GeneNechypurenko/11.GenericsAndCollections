@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01.Generics/01.Generics.csproj" />
+  <Project Path="02.Lists/02.Lists.csproj" />
+  <Project Path="03.Dictionaries/03.Dictionaries.csproj" />
+  <Project Path="HomeWork11/HomeWork11.csproj" />
+</Solution>
